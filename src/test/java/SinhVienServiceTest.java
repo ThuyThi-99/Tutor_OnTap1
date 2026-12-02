@@ -33,6 +33,10 @@ class SinhVienServiceTest {
     public void HL_suaSV_bien10(){
         SinhVien svMoi = new SinhVien("SV001", "Nguyen Thi Thuy",19, 10, 1, "QTKD");
     }
+    @Test
+    public void HL_suaSV_bien5(){
+        SinhVien svMoi = new SinhVien("SV001", "Nguyen Thi Thuy",19, 6, 1, "QTKD");
+    }
     //validate cac truogn k de trong
     @Test
     public void KHL_maTrong(){
